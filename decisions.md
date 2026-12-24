@@ -1,13 +1,6 @@
 # Decisions: Assignment 5
 
-Name:
-Roll:
-Repository URL:
-
-## My card
-# Decisions: Assignment 5
-
-Name:
+Name: Akidul Islam Jim
 Roll: 1519
 Repository URL: https://github.com/JimIITDU/ase-2026-assignment5
 
@@ -56,7 +49,7 @@ What my server does with the club notice IIT-2026-155: keeps it readable, shows 
 
 ## Change request (from 13 December)
 
-What changed, how old callers keep working, and the test that proves it:
+I have not received the change request text yet, so no change has been made for it. The old call search_notices(query, max_results) is checked by clients/nightly.py and tests/test_starter_rules.py.
 
 ## Audit of `community/`
 
@@ -76,4 +69,6 @@ What changed, how old callers keep working, and the test that proves it:
 
 | What I asked the agent for | What I checked first | What I checked after |
 |----------------------------|----------------------|----------------------|
-| | | |
+| Claude wrote server.py and tests/test_my_rules.py | My card | pytest (5 passed), nightly.py, green CI |
+| Claude drafted the community audit | Did not run the community code | (write what you checked) |
+| Claude drafted the decisions and security policy | The assignment requirements | (write what you checked) |

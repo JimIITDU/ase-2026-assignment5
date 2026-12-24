@@ -6,3 +6,4 @@ results/
 *.log
 .DS_Store
 .ruff_cache/
+audit.log

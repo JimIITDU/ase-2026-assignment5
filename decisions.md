@@ -70,5 +70,5 @@ I have not received the change request text yet, so no change has been made for 
 | What I asked the agent for | What I checked first | What I checked after |
 |----------------------------|----------------------|----------------------|
 | Claude wrote server.py and tests/test_my_rules.py | My card | pytest (5 passed), nightly.py, green CI |
-| Claude drafted the community audit | Did not run the community code | (write what you checked) |
-| Claude drafted the decisions and security policy | The assignment requirements | (write what you checked) |
+| Claude drafted the community audit | Did not run the community code | Line numbers not yet checked by me |
+| Claude drafted the decisions and security policy | The assignment requirements | Not yet checked against server.py by me |
